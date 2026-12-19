@@ -9,7 +9,6 @@ This repository holds the code and processed data for the manuscript:
 > <sup>2</sup> Department of Earth and Environmental Sciences, KU Leuven, Leuven, 3000, Belgium
 > <sup>3</sup> Hydrology and Water Management, WSP, Miraflores, Lima, Perú
 >
-> <sup>\*</sup> These authors contributed equally.
 
 The study compares five daily gridded precipitation products with ANA rain-gauge stations in the Peruvian Andes from 2005-01-01 to 2018-12-31. It looks at continuous statistics, rain/no-rain detection skill, ETCCDI-style extreme indices, and how performance changes with elevation.
 
